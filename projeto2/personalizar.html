@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustHat's - Crie seu Chapéu</title>
+    <link rel="stylesheet" href="estilizacao/css.css">
+    <style>
+        nav ul { list-style: none; display: flex; gap: 15px; padding: 0; }
+        form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagens/Spring.png" alt="Logo JustHat's" width="150" height="150" style="display: block; margin: 0 auto;">
+        <h1 style="color: #084665;">Crie seu Próprio Chapéu</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre a Loja</a></li>
+                <li><a href="personalizar.html">Crie seu Chapéu</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+                <li><a href="reclame.html">Reclame Aqui</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <h2 style="color: #39a8b3;">Monte a sua assinatura exclusiva</h2>
+        <p>Escolha cada detalhe abaixo e nossa equipe fabricará o chapéu ideal para você.</p>
+        <form action="#" method="POST">
+            <label for="modelo"><strong>1. Escolha o Modelo Base:</strong></label>
+            <select id="modelo" name="modelo" required>
+                <option value="fedora">Fedora (Clássico)</option>
+                <option value="panama">Panamá (Verão)</option>
+                <option value="bucket">Bucket Hat (Urbano)</option>
+                <option value="bone">Boné Aba Curva / Reta</option>
+                <option value="country">Country / Sertanejo</option>
+                <option value="boina">Boina</option>
+            </select>
+            <label for="material"><strong>2. Material Principal:</strong></label>
+            <select id="material" name="material" required>
+                <option value="feltro">Feltro de Lã</option>
+                <option value="palha">Palha Natural</option>
+                <option value="algodao">Algodão / Sarja</option>
+                <option value="couro">Couro Legítimo</option>
+                <option value="veludo">Veludo / Camurça</option>
+            </select>
+            <label for="cor"><strong>3. Cor Principal:</strong></label>
+            <input type="color" id="cor" name="cor" value="#655208">
+            <label for="tamanho"><strong>4. Tamanho (Circunferência da cabeça):</strong></label>
+            <select id="tamanho" name="tamanho" required>
+                <option value="P">P (54 - 55 cm)</option>
+                <option value="M">M (56 - 57 cm)</option>
+                <option value="G">G (58 - 59 cm)</option>
+                <option value="GG">GG (60 - 61 cm)</option>
+            </select>
+            <label for="faixa"><strong>5. Detalhes Extras (Faixa, bordado ou iniciais):</strong></label>
+            <input type="text" id="faixa" name="faixa" placeholder="Ex: Faixa preta com minhas iniciais J.H.">
+            <label for="observacoes"><strong>6. Observações do Pedido:</strong></label>
+            <textarea id="observacoes" name="observacoes" rows="4" placeholder="Descreva outros detalhes que deseja no seu chapéu..."></textarea>
+            <button type="submit" style="padding: 10px; background-color: #39a8b3; color: white; border: none; cursor: pointer;">Enviar Pedido de Fabricação</button>
+        </form>
+    </main>
+    <li><a href="index.html">Voltar para o Menu</a></li>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustHat's - Todas as Categorias</title>
+    <link rel="stylesheet" href="estilizacao/css.css">
+    <style>
+        body, input, select, textarea, button {
+            font-family: 'Garamond', 'EB Garamond', Georgia, serif;
+            background-color: #c8fdff;
+            color: #090909;
+            margin: 20px;
+        }
+        header img.logo {
+            display: block;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #655208;
+            text-align: center;
+        }
+        h2 {
+            color: #39a8b3;
+            text-align: center;
+            margin-top: 30px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #655208;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        nav a:hover {
+            color: #39a8b3;
+        }
+        .descricao-cat {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .vitrine {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .produto {
+            border: 1px solid #d6cfc2;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            width: 240px;
+            background-color: #ffffff;
+        }
+        .produto img {
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .produto button {
+            background-color: #655208;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .produto button:hover {
+            background-color: #39a8b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagens/Spring.png" alt="Logo JustHat's" width="180" height="180" class="logo">
+        <h1>Catálogo Completo JustHat's</h1>
+        
+        <!-- Menu Principal -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre a Loja</a></li>
+                <li><a href="personalizar.html">Crie seu Chapéu</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+                <li><a href="reclame.html">Reclame Aqui</a></li>
+            </ul>
+        </nav>
+        <hr>
+        <nav>
+            <ul>
+                <li><a href="#classicos">Clássicos e Sociais</a></li>
+                <li><a href="#verao">Verão, Praia e Palha</a></li>
+                <li><a href="#casuais">Casuais, Esportivos e Urbanos</a></li>
+                <li><a href="#trabalho">Rústicos, Regionais e de Trabalho</a></li>
+                <li><a href="#inverno">Inverno Extremo e Funcionais</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+            <section id="classicos">
+            <h2>Clássicos e Sociais</h2>
+            <p class="descricao-cat">Elegância atemporal para eventos formais, ternos e ocasiões especiais.</p>
+            <div class="vitrine">
+                <div class="produto">
+                    <img src="imagens/foto1.jpg" alt="Chapéu Fedora" width="210" height="210">
+                    <h3>Fedora Tradicional</h3>
+                    <p>Feltro de lã premium com faixa de gorgorão.</p>
+                    <p><strong>R$ 189,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto2.jpg" alt="Chapéu Coco" width="210" height="210">
+                    <h3>Chapéu Coco (Bowler)</h3>
+                    <p>Clássico britânico estruturado e sofisticado.</p>
+                    <p><strong>R$ 210,00</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto3.jpg" alt="Cartola" width="210" height="210">
+                    <h3>Cartola Clássica</h3>
+                    <p>Acabamento acetinado ideal para casamentos e galas.</p>
+                    <p><strong>R$ 249,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto4.jpg" alt="Boina Inglesa" width="210" height="210">
+                    <h3>Boina Inglesa Tweed</h3>
+                    <p>Tecido encorpado com caimento refinado.</p>
+                    <p><strong>R$ 129,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="verao">
+            <h2>Verão, Praia e Palha</h2>
+            <p class="descricao-cat">Leveza, frescor e proteção solar para dias ensolarados à beira-mar ou na piscina.</p>
+            <div class="vitrine">
+                <div class="produto">
+                    <img src="imagens/foto5.jpg" alt="Chapéu Panamá" width="210" height="210">
+                    <h3>Panamá Original</h3>
+                    <p>Trama leve e respirável feita artesanalmente.</p>
+                    <p><strong>R$ 179,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto6.jpg" alt="Chapéu Floppy" width="210" height="210">
+                    <h3>Floppy Aba Larga</h3>
+                    <p>Proteção UV máxima com visual elegante para praia.</p>
+                    <p><strong>R$ 149,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto7.jpg" alt="Chapéu Paris" width="210" height="210">
+                    <h3>Chapéu Paris Palha</h3>
+                    <p>Aba média estruturada com fita personalizável.</p>
+                    <p><strong>R$ 139,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto8.jpg" alt="Viseira de Palha" width="210" height="210">
+                    <h3>Viseira Trançada</h3>
+                    <p>Prática, dobrável e ideal para caminhadas ao sol.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="casuais">
+            <h2>Casuais, Esportivos e Urbanos</h2>
+            <p class="descricao-cat">Estilo despojado e conforto para o dia a dia, streetwear e prática de esportes.</p>
+            <div class="vitrine">
+                <div class="produto">
+                    <img src="imagens/foto9.jpg" alt="Boné Dad Hat" width="210" height="210">
+                    <h3>Boné Dad Hat Sarja</h3>
+                    <p>Aba curva 100% algodão com ajuste traseiro.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto10.jpg" alt="Bucket Hat" width="210" height="210">
+                    <h3>Bucket Hat Dupla Face</h3>
+                    <p>Visual urbano versátil para usar dos dois lados.</p>
+                    <p><strong>R$ 99,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto11.jpg" alt="Boné Snapback" width="210" height="210">
+                    <h3>Snapback Aba Reta</h3>
+                    <p>Estrutura firme com bordado em alto relevo.</p>
+                    <p><strong>R$ 119,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto12.jpg" alt="Boné Esportivo" width="210" height="210">
+                    <h3>Boné Dry-Fit Runner</h3>
+                    <p>Tecido ultra leve que absorve o suor.</p>
+                    <p><strong>R$ 95,00</strong></p>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="trabalho">
+            <h2>Rústicos, Regionais e de Trabalho</h2>
+            <p class="descricao-cat">Resistência, tradição e proteção para o campo, rodeios e atividades ao ar livre.</p>
+            <div class="vitrine">
+                <div class="produto">
+                    <img src="imagens/foto13.jpg" alt="Chapéu Country" width="210" height="210">
+                    <h3>Country Sertanejo</h3>
+                    <p>Feltro resistente com detalhes em couro trançado.</p>
+                    <p><strong>R$ 229,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto15.jpg" alt="Chapéu de Couro" width="210" height="210">
+                    <h3>Chapéu Cangaceiro / Couro</h3>
+                    <p>Couro legítimo tratado para alta durabilidade.</p>
+                    <p><strong>R$ 199,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto14.jpg" alt="Chapéu Australiano" width="210" height="210">
+                    <h3>Australiano Lona</h3>
+                    <p>Ideal para pesca, trilhas e trabalho sob sol forte.</p>
+                    <p><strong>R$ 199,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto16.jpg" alt="Chapéu Australiano" width="210" height="210">
+                    <h3>Australiano Lona</h3>
+                    <p>Ideal para pesca, trilhas e trabalho sob sol forte.</p>
+                 <p><strong>R$ 119,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="inverno">
+            <h2>Inverno Extremo e Funcionais</h2>
+            <p class="descricao-cat">Proteção térmica, impermeabilidade e conforto contra frio intenso, vento e chuva.</p>
+            <div class="vitrine">
+                <div class="produto">
+                    <img src="imagens/foto17.jpg" alt="Chapéu Ushanka" width="210" height="210">
+                    <h3>Ushanka Pelúcia Térmica</h3>
+                    <p>Protetores de orelha forrados para neve e frio intenso.</p>
+                    <p><strong>R$ 159,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto18.jpg" alt="Gorro Tricô" width="210" height="210">
+                    <h3>Gorro Lã Merino</h3>
+                    <p>Isolamento térmico natural sem pinicar.</p>
+                    <p><strong>R$ 79,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto19.jpg" alt="Chapéu Impermeável" width="210" height="210">
+                    <h3>Chapéu Impermeável Rain</h3>
+                    <p>Tecido hidrorepelente com aba protetora contra chuva.</p>
+                    <p><strong>R$ 139,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+                <div class="produto">
+                    <img src="imagens/foto20.jpg" alt="Balaclava Térmica" width="210" height="210">
+                    <h3>Gorro Fleece Corta-Vento</h3>
+                    <p>Proteção completa para montanhismo e baixas temperaturas.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><strong>JustHat's</strong> — Mais que um acessório, uma assinatura</p>
+        <p><a href="#" style="color: #655208;">Voltar ao topo ↑</a></p>
+    </footer>
+    <li><a href="index.html">Voltar para o Menu</a></li>
+</body>
+</html>
+

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustHat's - Reclame Aqui</title>
+    <link rel="stylesheet" href="estilizacao/css.css">
+    <style>
+        nav ul { list-style: none; display: flex; gap: 15px; padding: 0; }
+        form { display: flex; flex-direction: column; gap: 12px; max-width: 500px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagens/Spring.png" alt="Logo JustHat's" width="200" height="200" style="display: block; margin: 0 auto;">
+        <h1 style="color: #084665;">Reclame Aqui - Atendimento JustHat's</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre a Loja</a></li>
+                <li><a href="personalizar.html">Crie seu Chapéu</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+                <li><a href="reclame.html">Reclame Aqui</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <h2 style="color: #39a8b3;">Como podemos ajudar?</h2>
+        <p>Teve algum problema com seu chapéu, entrega ou atendimento? Registre sua manifestação abaixo. Nossa equipe responderá em até 24 horas úteis.</p>
+        <form action="#" method="POST">
+            <label for="cliente_nome">Seu Nome:</label>
+            <input type="text" id="cliente_nome" name="cliente_nome" required>
+            <label for="cliente_email">E-mail de Contato:</label>
+            <input type="email" id="cliente_email" name="cliente_email" required>
+            <label for="pedido">Número do Pedido (opcional):</label>
+            <input type="text" id="pedido" name="pedido" placeholder="Ex: #JH1234">
+            <label for="motivo">Motivo do Contato:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="atraso">Atraso na entrega</option>
+                <option value="defeito">Produto com defeito</option>
+                <option value="troca">Troca de tamanho / modelo</option>
+                <option value="personalizado">Problema com chapéu personalizado</option>
+                <option value="outro">Outros assuntos / Sugestões</option>
+            </select>
+            <label for="relato">Descreva o ocorrido:</label>
+            <textarea id="relato" name="relato" rows="5" required placeholder="Conte com detalhes o que aconteceu..."></textarea>
+            <button type="submit" style="padding: 10px; background-color: #39a8b3; color: white; border: none; cursor: pointer;">Enviar Reclamação</button>
+        </form>
+    </main>
+    <li><a href="index.html">Voltar para o Menu</a></li>
+</body>
+</html>

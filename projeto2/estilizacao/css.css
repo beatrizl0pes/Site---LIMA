@@ -1,0 +1,14 @@
+body {
+    background-color: #c8fdff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    font-family: 'Perpetua', Georgia, serif;
+    text-align: center;
+}
+
+body, input, select, textarea, button {
+    font-family: 'Garamond', 'EB Garamond', Georgia, serif;
+}

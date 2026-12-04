@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustHat's - Cadastro</title>
+    <link rel="stylesheet" href="estilizacao/css.css">
+    <style>
+        nav ul { list-style: none; display: flex; gap: 15px; padding: 0; }
+        form { display: flex; flex-direction: column; gap: 12px; max-width: 450px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagens/Spring.png" alt="Logo JustHat's" width="200" height="200" style="display: block; margin: 0 auto;">
+        <h1 style="color: #084665;">Página de Cadastro</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre a Loja</a></li>
+                <li><a href="personalizar.html">Crie seu Chapéu</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+                <li><a href="reclame.html">Reclame Aqui</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <h2 style="color: #39a8b3;">Crie sua conta</h2>
+        <p>Cadastre-se para acompanhar seus pedidos, salvar seus chapéus personalizados e receber novidades.</p>
+        <form action="#" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+            <label for="telefone">Telefone / WhatsApp:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+            <label for="nascimento">Data de Nascimento:</label>
+            <input type="date" id="nascimento" name="nascimento">
+            <label for="endereco">Endereço para Entrega:</label>
+            <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro, cidade - UF">
+            <label for="senha">Crie uma Senha:</label>
+            <input type="password" id="senha" name="senha" required placeholder="Mínimo 6 caracteres">
+            <button type="submit" style="padding: 10px; background-color: #39a8b3; color: white; border: none; cursor: pointer;">Finalizar Cadastro</button>
+        </form>
+    </main>
+    <li><a href="index.html">Voltar para o Menu</a></li>
+</body>
+</html>
